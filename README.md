@@ -16,6 +16,19 @@ Content lives in `/content` as JSON and Supabase stores only anonymous answers.
 
 ---
 
+## Team and contributions
+
+DTO 5389 Digital Transformation Technologies, Group 6. Listed in the order work was handed off.
+
+| Member | Role | Contribution | Where to see it |
+| --- | --- | --- | --- |
+| Erika Assabayeva | Learning content | Wrote the 20 practice scenarios, glossary terms and test forms; proposed storing one answer row per scenario; analysed the before/after results | `content/`, `analysis/` (content committed by Mei Shan) |
+| Mei Shan Wan | UX design, data architecture and privacy | Designed the interface and the Check It workflow; led the data architecture with input from Erika and Tiffany; added Canadian privacy rules and the fixes found in review and testing; set up the live database and hosting | `docs/`, pull requests #2–#13 |
+| Sathye Venkata Ramanan | Application build | Built the full first version of the app, including the database tables, and the Check It feature, including its log table | Commits `bf83bd2` (app 1.0.0) and `d441341` (app 2.0.0). Delivered as files and uploaded by Mei Shan, so GitHub shows another author |
+| Tiffany Arrowsmith | Testing and evaluation | Set up the participant-code process, ran the test sessions with older adults and reported the results | "Running a test session" in this README; results in the final report |
+
+Built with AI coding assistance (Claude Code). Commits made in Claude sessions show Claude as author or co-author. Every change passed the automated tests before merging.
+
 ## 1. Put it on GitHub (about 5 minutes)
 
 This folder is already a git repository with the first commit and tags `v1.0.0` and `content-v1.0.0`.
